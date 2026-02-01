@@ -1,4 +1,4 @@
-/*let arr=[54,2,5,25,65];
+var arr=[54,2,5,25,65];
 let max=arr[0];
 for(i=1;i<arr.length;i++){
     if(max<arr[i]){
@@ -6,10 +6,10 @@ for(i=1;i<arr.length;i++){
     }
 
 }
-console.log(max);*/
+console.log(max);
 
 
-/*let arr=[1,2,3,4,5,6];
+var arr=[1,2,3,4,5,6];
 let left=0, right=arr.length-1;
 
 while(left<right){
@@ -22,12 +22,16 @@ while(left<right){
     
 }
 console.log(arr);
-*/
 
-let arr=[1,2,3,4,5];
+
+var arr=[1,2,3,4,5];
 let n=arr.length;
 for(let i=0;i<n-1;i++){
     arr[i]=arr[i + 1];
 }
 arr.lenght=n-1;
 console.log(arr);
+
+
+
+console.log("Hello World");
